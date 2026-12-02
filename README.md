@@ -3,7 +3,7 @@
 # bb-plugins-screenshots
 
 A picture of every story in [bb-plugins](https://github.com/danielbachhuber/bb-plugins),
-taken after each commit there. The images live here so bb-plugins keeps a
+taken when each plugin is released. The images live here so bb-plugins keeps a
 small history while the visual history is still available.
 
 ## The plugins and shared packages
@@ -29,6 +29,7 @@ small history while the visual history is still available.
 | [Super Diff](super-diff/README.md) | Group a thread's diff by concern in the Diff tab, with an explanation for each group and notes under the lines that need them. | 17 stories |
 | [Super Diff v1](super-diff-v1/README.md) | Review a branch one concern at a time. | 18 stories |
 | [sweep-ui](sweep-ui/README.md) | The list Issue Sweep, PR Sweep, and Review Sweep draw each tab with: summary squares, rows ordered Now, Next, and Later, and a stage track. | 3 stories |
+| [Thread Commander](thread-commander/README.md) | Every thread on one page, sorted by what needs you, with the focused thread open as a live chat you can answer. | 2 stories |
 | [Thread Overview](thread-overview/README.md) | A band under each thread's header saying what the thread is for, what has been done so far, and which step it is on, written by the agent as it works and edited by you in place. | 1 story |
 | [Tokenomics](tokenomics/README.md) | See what threads cost in tokens and time, each thread's goal, turns against forecasts, if limits last, and be asked before costly turns. | 43 stories |
 | [Weekly Review](weekly-review/README.md) | One page of what you actually did this week, gathered at 7am and 1pm on weekdays, sorted into workstreams by rules you refine, and set against the priorities in last week's entry, to write the journal entry from. | 8 stories |
