@@ -16,7 +16,7 @@ small history while the visual history is still available.
 | [Dev Bar](dev-bar/README.md) | A status bar that starts, stops, and restarts a checkout's dev services, and stops them when its last thread is archived or deleted. | 11 stories |
 | [Diff Comment](diff-comment/README.md) | Leave review comments on a thread's diff and ask the agent about each one, with the pull request's review comments on the same lines. | 10 stories |
 | [Diff Viewed Enhanced](diff-viewed/README.md) | Counts the files you've checked Viewed in bb's changes panel, syncs them with GitHub, and keeps them folded when you expand all. | 4 stories |
-| [GitHub Context](gh-context/README.md) | Replaces bb's composer banner with the thread's pull request, its stack and reviewers, linked issues, its changes, and a Harvest timer. | 5 stories |
+| [GH Context](gh-context/README.md) | Each thread's pull request and issues above the composer, and pages for pull requests, reviews, issues, milestones, and a team dashboard. | 67 stories |
 | [Impromptu UI](impromptu-ui/README.md) | Turns your agent's walls of text into interfaces you can click. | 75 stories |
 | [Issue Sweep](issue-sweep/README.md) | Open GitHub issues assigned to you, split into what needs you and everything else grouped by board status, with local notes, an On hold box that sinks an issue to the bottom, new comment counts, and the comments a click away. | 7 stories |
 | [Markdown Editor](markdown-editor/README.md) | Edit markdown files in the tab bb opens them in, preview the result, and save with Cmd+S without overwriting an agent's edits. | 7 stories |
